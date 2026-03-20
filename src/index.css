@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-primary: #0f0f1a;
+    --bg-secondary: #1a1a2e;
+    --accent: #6c63ff;
+    --accent-secondary: #ff6584;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+}
